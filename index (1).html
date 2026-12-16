@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131f">
+<title>Narges Personal Agent Services</title>
+<style>
+:root{--bg:#0b1020;--panel:#151c2e;--panel2:#1c2740;--line:#2a3652;--text:#f4f6ff;--muted:#9ca9c5;--accent:#8b7cff;--accent2:#45d6c5;--danger:#ff7185}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#24234b 0,transparent 38%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:auto;padding:22px 16px 40px}.top{display:flex;align-items:center;gap:13px;margin:8px 0 24px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:24px;font-weight:800;color:#0b1020;box-shadow:0 8px 28px #8b7cff44}.brand{min-width:0}.brand h1{font-size:18px;margin:0 0 3px;direction:ltr;text-align:right}.brand p{margin:0;color:var(--muted);font-size:12px}.pill{margin-right:auto;border:1px solid #315e5b;color:#7ef0d9;border-radius:99px;padding:6px 10px;font-size:11px;white-space:nowrap}
+.hero{padding:23px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(140deg,#20264a,#151c2e 65%);margin-bottom:16px}.eyebrow{color:var(--accent2);font-size:12px;font-weight:700}.hero h2{font-size:25px;line-height:1.5;margin:9px 0}.hero p{color:var(--muted);line-height:1.9;margin:0 0 17px;font-size:14px}.actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.btn{border:0;border-radius:13px;padding:13px 14px;font:inherit;font-weight:700;cursor:pointer;background:var(--accent);color:white}.btn.secondary{background:#26314d;color:var(--text);border:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;min-height:116px}.card .ico{font-size:22px}.card h3{font-size:14px;margin:8px 0 4px}.card p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}.section{margin-top:22px}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.section h2{font-size:17px;margin:0}.small{color:var(--muted);font-size:11px}.taskbox,.chatbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px}.taskrow{display:flex;gap:9px;margin-bottom:10px}.field{min-width:0;flex:1;background:#0e1526;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text);font:inherit;outline:none}.field:focus{border-color:var(--accent)}.task{display:flex;align-items:center;gap:9px;padding:10px 2px;border-bottom:1px solid #26314a;font-size:13px}.task:last-child{border:0}.task input{accent-color:var(--accent);width:17px;height:17px}.task.done span{text-decoration:line-through;color:var(--muted)}.chatlog{height:190px;overflow:auto;display:flex;flex-direction:column;gap:9px;margin-bottom:12px}.bubble{max-width:90%;padding:10px 12px;border-radius:14px;font-size:13px;line-height:1.8;background:#26314d;align-self:flex-start;white-space:pre-wrap}.bubble.me{background:#5145a8;align-self:flex-end}.chatinput{display:flex;gap:8px}.chatinput .field{width:100%}.foot{text-align:center;color:#74819d;font-size:11px;margin:24px 0 0;line-height:1.8}
+@media(max-width:420px){.hero{padding:18px}.hero h2{font-size:22px}.grid{gap:9px}.card{padding:13px}.pill{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top">
+ <div class="logo">N</div>
+ <div class="brand"><h1>Narges Personal Agent Services</h1><p>Personal assistant · Your day, more organized</p></div>
+ <span class="pill">● Ready</span>
+</header>
+<section class="hero">
+ <div class="eyebrow">دستیار شخصی شما</div>
+ <h2>سلام! چطور می‌تونم کمکت کنم؟</h2>
+ <p>کارها، یادداشت‌ها و برنامه‌های روزانه‌ات رو اینجا مدیریت کن. این نسخه اولیه روی همین دستگاه کار می‌کنه.</p>
+ <div class="actions">
+  <button class="btn" onclick="document.querySelector('#taskInput').focus()">＋ افزودن کار</button>
+  <button class="btn secondary" onclick="document.querySelector('#messageInput').focus()">✦ گفتگو با دستیار</button>
+ </div>
+</section>
+<div class="grid">
+ <article class="card"><div class="ico">✓</div><h3>مدیریت کارها</h3><p>کارهای روزانه‌ات رو ثبت و تیک بزن.</p></article>
+ <article class="card"><div class="ico">✎</div><h3>یادداشت سریع</h3><p>ایده‌ها و نکته‌های مهمت رو نگه دار.</p></article>
+ <article class="card"><div class="ico">✦</div><h3>دستیار هوشمند</h3><p>در این نسخه، گفتگوی نمایشی و آفلاین فعال است.</p></article>
+ <article class="card"><div class="ico">⌂</div><h3>فضای شخصی</h3><p>اطلاعات این نسخه در مرورگر همین دستگاه ذخیره می‌شود.</p></article>
+</div>
+<section class="section">
+ <div class="section-head"><h2>فهرست کارهای من</h2><span class="small" id="taskCount">۰ کار</span></div>
+ <div class="taskbox">
+  <div class="taskrow"><input id="taskInput" class="field" placeholder="مثلاً: تماس با مشتری..." maxlength="120"><button class="btn" onclick="addTask()">افزودن</button></div>
+  <div id="tasks"></div>
+ </div>
+</section>
+<section class="section">
+ <div class="section-head"><h2>یادداشت سریع</h2><span class="small">ذخیره خودکار</span></div>
+ <div class="taskbox"><textarea id="notes" class="field" style="width:100%;min-height:105px;resize:vertical" placeholder="یادداشتت رو اینجا بنویس..."></textarea></div>
+</section>
+<section class="section">
+ <div class="section-head"><h2>گفتگو با دستیار</h2><span class="small">نسخه آزمایشی</span></div>
+ <div class="chatbox"><div class="chatlog" id="chatlog"><div class="bubble">سلام! من دستیار شخصی نرگس هستم. می‌تونم در این نسخه آزمایشی به پیام‌های ساده پاسخ بدم. چه کاری داری؟</div></div>
+  <div class="chatinput"><input id="messageInput" class="field" placeholder="پیامت رو بنویس..." maxlength="300"><button class="btn" onclick="sendMessage()">ارسال</button></div>
+ </div>
+</section>
+<p class="foot">Narges Personal Agent Services · نسخه اولیه 1.0<br>برای استفاده واقعی از هوش مصنوعی آنلاین، بعداً باید سرویس هوش مصنوعی و اتصال امن آن راه‌اندازی شود.</p>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let tasks=JSON.parse(localStorage.getItem('narges_tasks')||'[]');
+function saveTasks(){localStorage.setItem('narges_tasks',JSON.stringify(tasks));renderTasks()}
+function renderTasks(){
+ $('#tasks').innerHTML='';
+ tasks.forEach((t,i)=>{const row=document.createElement('label');row.className='task'+(t.done?' done':'');
+ const cb=document.createElement('input');cb.type='checkbox';cb.checked=t.done;cb.onchange=()=>{tasks[i].done=cb.checked;saveTasks()};
+ const span=document.createElement('span');span.textContent=t.text;span.style.flex='1';
+ const del=document.createElement('button');del.textContent='حذف';del.className='btn secondary';del.style.padding='6px 9px';del.style.fontSize='11px';del.onclick=()=>{tasks.splice(i,1);saveTasks()};
+ row.append(cb,span,del);$('#tasks').append(row)});
+ $('#taskCount').textContent=tasks.length+' کار';
+}
+function addTask(){const v=$('#taskInput').value.trim();if(!v)return;tasks.unshift({text:v,done:false});$('#taskInput').value='';saveTasks()}
+$('#taskInput').addEventListener('keydown',e=>{if(e.key==='Enter')addTask()});
+$('#notes').value=localStorage.getItem('narges_notes')||'';
+$('#notes').addEventListener('input',()=>localStorage.setItem('narges_notes',$('#notes').value));
+function sendMessage(){const input=$('#messageInput'),v=input.value.trim();if(!v)return;addBubble(v,true);input.value='';
+let answer='پیامت رو دریافت کردم. در نسخه بعدی می‌تونیم قابلیت‌های هوشمند بیشتری به من اضافه کنیم.';
+if(/سلام|درود/.test(v))answer='سلام! خوش اومدی 🌷 چه کاری برات انجام بدم؟';
+else if(/کار|وظیفه|برنامه/.test(v))answer='برای ثبت یک کار، از بخش «فهرست کارهای من» استفاده کن. می‌تونی بعد از انجامش تیک بزنی.';
+else if(/یادداشت/.test(v))answer='یادداشتت رو در بخش «یادداشت سریع» بنویس؛ به‌صورت خودکار روی همین دستگاه ذخیره می‌شه.';
+else if(/اسم|نام/.test(v))answer='نام من Narges Personal Agent Services است.';
+setTimeout(()=>addBubble(answer,false),250)}
+function addBubble(text,me){const b=document.createElement('div');b.className='bubble'+(me?' me':'');b.textContent=text;$('#chatlog').append(b);$('#chatlog').scrollTop=$('#chatlog').scrollHeight}
+$('#messageInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendMessage()});
+renderTasks();
+</script>
+</body>
+</html>
